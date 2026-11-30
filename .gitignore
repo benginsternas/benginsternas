@@ -1,0 +1,59 @@
+# JetBrains IDEs (IntelliJ IDEA, PyCharm, WebStorm, Android Studio, Fleet, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+out/
+
+# Visual Studio Code & Forks (Cursor, Windsurf, VSCodium, etc.)
+.vscode/
+.cursor/
+*.code-workspace
+.history/
+
+# AI Dev Tools (Claude Code, Antigravity, Codex)
+.claude/
+.codex/
+.agents/
+.agent/
+.gemini/
+.antigravity/
+
+# Other Editors (Xcode, Zed, Sublime Text, Vim, Emacs)
+*.xcuserdata/
+xcuserdata/
+.zed/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+\#*\#
+.#*
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# Linux
+.directory
+.Trash-*
+
+# Environment & Temporary Files
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.bak
